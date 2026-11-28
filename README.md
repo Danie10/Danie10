@@ -38,11 +38,11 @@ I blog daily (about 3 to 5 posts per day) on various social networks such as:
 <a id="recent-blog-posts"></a>
 # 📰 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [K53 app developed by Cape Town teen grows from 350 to 60 000 users](https://gadgeteer.co.za/k53-app-developed-by-cape-town-teen-grows-from-350-to-60-000-users/)
 - [MeshCore and human presence sensors](https://gadgeteer.co.za/meshcore-and-human-presence-sensors/)
 - [Wired Says ‘Please Let The Internet Die.’ Some Of Us Are Busy Building A Better One.](https://gadgeteer.co.za/wired-says-please-let-the-internet-die-some-of-us-are-busy-building-a-better-one/)
 - [Why I Moved From Portainer To Dockhand](https://gadgeteer.co.za/why-i-moved-from-portainer-to-dockhand/)
 - [You don’t need a spare slot for an extra NVMe drive](https://gadgeteer.co.za/you-dont-need-a-spare-slot-for-an-extra-nvme-drive/)
-- [Can’t tell your USB-C cable’s specs? This free Android app reads them in seconds](https://gadgeteer.co.za/cant-tell-your-usb-c-cables-specs-this-free-android-app-reads-them-in-seconds/)
 <!-- BLOG-POST-LIST:END -->
 
 <a id="videos"></a>
