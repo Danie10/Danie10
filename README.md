@@ -38,11 +38,11 @@ I blog daily (about 3 to 5 posts per day) on various social networks such as:
 <a id="recent-blog-posts"></a>
 # 📰 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Recent study shows most health advice from influencers is bad advice](https://gadgeteer.co.za/recent-study-shows-most-health-advice-from-influencers-is-bad-advice/)
+- [This UK-based Company is Giving Us Hope for an Open Source GPS Watch for Builders](https://gadgeteer.co.za/this-uk-based-company-is-giving-us-hope-for-an-open-source-gps-watch-for-builders/)
+- [Docker has seven network drivers but your homelab only needs three](https://gadgeteer.co.za/docker-has-seven-network-drivers-but-your-homelab-only-needs-three/)
+- [Linux’s KDE Plasma is what Windows 11 would be if Microsoft actually cared](https://gadgeteer.co.za/linuxs-kde-plasma-is-what-windows-11-would-be-if-microsoft-actually-cared/)
 - [Oxford University Press crowns ‘slopaganda’ its 2026 Word of the Year](https://gadgeteer.co.za/oxford-university-press-crowns-slopaganda-its-2026-word-of-the-year/)
-- [ICASA opens South Africa’s zero-rating portal six weeks before deadline](https://gadgeteer.co.za/icasa-opens-south-africas-zero-rating-portal-six-weeks-before-deadline/)
-- [Projectivy Launcher got rid of the ads and clutter on my Google TV](https://gadgeteer.co.za/projectivy-launcher-got-rid-of-the-ads-and-clutter-on-my-google-tv/)
-- [K53 app developed by Cape Town teen grows from 350 to 60 000 users](https://gadgeteer.co.za/k53-app-developed-by-cape-town-teen-grows-from-350-to-60-000-users/)
-- [MeshCore and human presence sensors](https://gadgeteer.co.za/meshcore-and-human-presence-sensors/)
 <!-- BLOG-POST-LIST:END -->
 
 <a id="videos"></a>
