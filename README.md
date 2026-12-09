@@ -38,11 +38,11 @@ I blog daily (about 3 to 5 posts per day) on various social networks such as:
 <a id="recent-blog-posts"></a>
 # 📰 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Meta’s Old Excuse for Tracking Users Just Lost in Court](https://gadgeteer.co.za/metas-old-excuse-for-tracking-users-just-lost-in-court/)
 - [Old AMD graphics cards have aged better than the Nvidia cards they competed with, and the RX 580 is the proof](https://gadgeteer.co.za/old-amd-graphics-cards-have-aged-better-than-the-nvidia-cards-they-competed-with-and-the-rx-580-is-the-proof/)
 - [A Pretoria-built warplane is heading for Microsoft Flight Simulator](https://gadgeteer.co.za/a-pretoria-built-warplane-is-heading-for-microsoft-flight-simulator/)
 - [LibreOffice breaks download and donation records as users flee US-based tech, co-founder says](https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/)
 - [Recent study shows most health advice from influencers is bad advice](https://gadgeteer.co.za/recent-study-shows-most-health-advice-from-influencers-is-bad-advice/)
-- [This UK-based Company is Giving Us Hope for an Open Source GPS Watch for Builders](https://gadgeteer.co.za/this-uk-based-company-is-giving-us-hope-for-an-open-source-gps-watch-for-builders/)
 <!-- BLOG-POST-LIST:END -->
 
 <a id="videos"></a>
