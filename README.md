@@ -38,11 +38,11 @@ I blog daily (about 3 to 5 posts per day) on various social networks such as:
 <a id="recent-blog-posts"></a>
 # 📰 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [I still use Tailscale, but Cloudflare Tunnels is how I share my self-hosted apps publicly](https://gadgeteer.co.za/i-still-use-tailscale-but-cloudflare-tunnels-is-how-i-share-my-self-hosted-apps-publicly/)
 - [KDE Plasma’s Spectacle Screenshot Tool Does More Than You Think](https://gadgeteer.co.za/kde-plasmas-spectacle-screenshot-tool-does-more-than-you-think/)
 - [Linux is heading to space with a new foundation backed by NASA](https://gadgeteer.co.za/linux-is-heading-to-space-with-a-new-foundation-backed-by-nasa/)
 - [A whole family can stream games from one home server GPU using Wolf with Moonlight clients](https://gadgeteer.co.za/a-whole-family-can-stream-games-from-one-home-server-gpu-using-wolf-with-moonlight-clients/)
 - [Meta’s Old Excuse for Tracking Users Just Lost in Court](https://gadgeteer.co.za/metas-old-excuse-for-tracking-users-just-lost-in-court/)
-- [Old AMD graphics cards have aged better than the Nvidia cards they competed with, and the RX 580 is the proof](https://gadgeteer.co.za/old-amd-graphics-cards-have-aged-better-than-the-nvidia-cards-they-competed-with-and-the-rx-580-is-the-proof/)
 <!-- BLOG-POST-LIST:END -->
 
 <a id="videos"></a>
