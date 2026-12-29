@@ -38,11 +38,11 @@ I blog daily (about 3 to 5 posts per day) on various social networks such as:
 <a id="recent-blog-posts"></a>
 # 📰 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [If Immich photos had some shortcomings try Noodle Gallery](https://gadgeteer.co.za/if-immich-photos-had-some-shortcomings-try-noodle-gallery/)
 - [Freenet: websites and chat without Big Tech’s servers](https://gadgeteer.co.za/freenet-websites-and-chat-without-big-techs-servers/)
 - [Meta Has Created a Circular Dead Internet of AI Advertising Hell](https://gadgeteer.co.za/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/)
 - [A French city in the Loire Valley uses Mastodon to communicate with residents and visitors](https://gadgeteer.co.za/a-french-city-in-the-loire-valley-uses-mastodon-to-communicate-with-residents-and-visitors/)
 - [Leafen: Notion, Slack and Google Docs rebuilt as open source](https://gadgeteer.co.za/leafen-notion-slack-and-google-docs-rebuilt-as-open-source/)
-- [iDroid runs an unmodified iOS system on Android with no root or flashing required](https://gadgeteer.co.za/idroid-runs-an-unmodified-ios-system-on-android-with-no-root-or-flashing-required/)
 <!-- BLOG-POST-LIST:END -->
 
 <a id="videos"></a>
