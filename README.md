@@ -38,11 +38,11 @@ I blog daily (about 3 to 5 posts per day) on various social networks such as:
 <a id="recent-blog-posts"></a>
 # 📰 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [OpenMouse is an open-source browser-based control panel for supported gaming mice](https://gadgeteer.co.za/openmouse-is-an-open-source-browser-based-control-panel-for-supported-gaming-mice/)
 - [NoteCraft is an open-source cross-platform note-taking and organisation app](https://gadgeteer.co.za/notecraft-is-an-open-source-cross-platform-note-taking-and-organisation-app/)
 - [This free plugin makes Obsidian on your phone feel like a native notes app](https://gadgeteer.co.za/this-free-plugin-makes-obsidian-on-your-phone-feel-like-a-native-notes-app/)
 - [If Immich photos had some shortcomings try Noodle Gallery](https://gadgeteer.co.za/if-immich-photos-had-some-shortcomings-try-noodle-gallery/)
 - [Freenet: websites and chat without Big Tech’s servers](https://gadgeteer.co.za/freenet-websites-and-chat-without-big-techs-servers/)
-- [Meta Has Created a Circular Dead Internet of AI Advertising Hell](https://gadgeteer.co.za/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/)
 <!-- BLOG-POST-LIST:END -->
 
 <a id="videos"></a>
