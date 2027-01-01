@@ -38,11 +38,11 @@ I blog daily (about 3 to 5 posts per day) on various social networks such as:
 <a id="recent-blog-posts"></a>
 # 📰 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Unshittify is a database of software that keeps hardware working for the people who own it](https://gadgeteer.co.za/unshittify-is-a-database-of-software-that-keeps-hardware-working-for-the-people-who-own-it/)
+- [Fly Away Flight Simulator is a free flight simulator you play online in your browser](https://gadgeteer.co.za/fly-away-flight-simulator-is-a-free-flight-simulator-you-play-online-in-your-browser/)
 - [The QR Code Backlash Is Back](https://gadgeteer.co.za/the-qr-code-backlash-is-back/)
 - [Portable Markdown is a new open-source document format combining Markdown’s editability with PDF-style formatting](https://gadgeteer.co.za/portable-markdown-is-a-new-open-source-document-format-combining-markdowns-editability-with-pdf-style-formatting/)
 - [OpenMouse is an open-source browser-based control panel for supported gaming mice](https://gadgeteer.co.za/openmouse-is-an-open-source-browser-based-control-panel-for-supported-gaming-mice/)
-- [NoteCraft is an open-source cross-platform note-taking and organisation app](https://gadgeteer.co.za/notecraft-is-an-open-source-cross-platform-note-taking-and-organisation-app/)
-- [This free plugin makes Obsidian on your phone feel like a native notes app](https://gadgeteer.co.za/this-free-plugin-makes-obsidian-on-your-phone-feel-like-a-native-notes-app/)
 <!-- BLOG-POST-LIST:END -->
 
 <a id="videos"></a>
