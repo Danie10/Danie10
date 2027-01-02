@@ -38,11 +38,11 @@ I blog daily (about 3 to 5 posts per day) on various social networks such as:
 <a id="recent-blog-posts"></a>
 # 📰 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [A year of IRC as IRCLab analysis saw it for 2026](https://gadgeteer.co.za/a-year-of-irc-as-irclab-analysis-saw-it-for-2026/)
 - [WM Keyboard — Open-Source Android Keyboard With Everything In It!](https://gadgeteer.co.za/wm-keyboard-open-source-android-keyboard-with-everything-in-it/)
 - [Unshittify is a database of software that keeps hardware working for the people who own it](https://gadgeteer.co.za/unshittify-is-a-database-of-software-that-keeps-hardware-working-for-the-people-who-own-it/)
 - [Fly Away Flight Simulator is a free flight simulator you play online in your browser](https://gadgeteer.co.za/fly-away-flight-simulator-is-a-free-flight-simulator-you-play-online-in-your-browser/)
 - [The QR Code Backlash Is Back](https://gadgeteer.co.za/the-qr-code-backlash-is-back/)
-- [Portable Markdown is a new open-source document format combining Markdown’s editability with PDF-style formatting](https://gadgeteer.co.za/portable-markdown-is-a-new-open-source-document-format-combining-markdowns-editability-with-pdf-style-formatting/)
 <!-- BLOG-POST-LIST:END -->
 
 <a id="videos"></a>
